@@ -1,0 +1,80 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f8f9;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    margin: 0;
+}
+
+.todo-app {
+    background-color: white;
+    width: 400px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.header {
+    background: linear-gradient(to bottom, #fdfdfd, #e9e9e9);
+    padding: 15px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.header h1 {
+    margin: 0;
+    color: #008000;
+    font-size: 24px;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.task:last-child {
+    border-bottom: none;
+}
+
+.text {
+    font-size: 18px;
+    font-weight: bold;
+    color: #008000;
+}
+
+/* Стилі для пустого чекбокса */
+.checkbox {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #b3b3b3;
+    border-radius: 50%;
+    margin-right: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Стилі для виконаного чекбокса */
+.completed .checkbox {
+    border-color: #008000;
+}
+
+.completed .checkbox::after {
+    content: '✔';
+    color: #008000;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Закреслений текст для виконаних завдань */
+.completed .text {
+    text-decoration: line-through;
+}
